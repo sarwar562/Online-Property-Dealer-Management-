@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | SkarduHub</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="img/Skardu-Prop-logo.png" class="logo" alt="Skardu Property"></a>
+    <button id="menu-btn" aria-label="Open menu">☰</button>
+    <nav id="menu">
+      <a href="index.html">Home</a><a href="property.html">Properties</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a>
+      <a href="contact.html" class="btn">Get Started →</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="contact-heading">
+      <h1 id="contact-heading">Contact Us</h1>
+      <p>📞 03467988091 &nbsp; ✉️ hello@skarduhub.com</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" autocomplete="name" minlength="2" maxlength="60" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" autocomplete="email" maxlength="100" required>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9+() -]{7,20}" maxlength="20" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" minlength="3" maxlength="100" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" minlength="10" maxlength="1000" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section aria-labelledby="location-heading">
+      <h2 id="location-heading">Our Location - Skardu</h2>
+      <div class="location-map">
+        <iframe
+          src="https://maps.google.com/maps?q=Skardu%2C%20Gilgit-Baltistan&z=11&output=embed"
+          title="Map showing Skardu, Gilgit-Baltistan"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+    <section>
+      <h2>Share This Website</h2>
+      <a class="share" href="#" data-to="https://wa.me/?text=" aria-label="Share on WhatsApp"><span aria-hidden="true">☎</span> WhatsApp</a>
+      <a class="share" href="#" data-to="https://www.facebook.com/sharer/sharer.php?u=" aria-label="Share on Facebook"><span aria-hidden="true">f</span> Facebook</a>
+      <a class="share" href="#" data-to="https://twitter.com/intent/tweet?url=" aria-label="Share on X"><span aria-hidden="true">𝕏</span> X</a>
+      <a class="share" href="#" data-to="https://www.linkedin.com/sharing/share-offsite/?url=" aria-label="Share on LinkedIn"><span aria-hidden="true">in</span> LinkedIn</a>
+    </section>
+  </main>
+
+  <footer>
+    <div><b>SkarduHub</b><br>BUY, SELL, RENT, SKARDU</div>
+    <div><a href="index.html">Home</a><br><a href="index.html#properties">Properties</a><br><a href="about.html">About</a><br><a href="contact.html">Contact</a></div>
+    <div>📞 03467988091<br>✉️ hello@skarduhub.com<br>✉️ sagarsarwar091@gmail.com<br>📍 Skardu, Gilgit-Baltistan</div>
+    <div>© 2026 SkarduHub. All rights reserved.</div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

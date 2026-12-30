@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Properties | SkarduHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="property-page">
+    <header class="site-header">
+        <a href="index.html" aria-label="SkarduHub home">
+            <img src="img/Skardu-Prop-logo.png" class="site-logo" alt="Skardu Property">
+        </a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Open menu" aria-expanded="false"
+            aria-controls="siteNavigation">☰</button>
+        <nav class="site-nav" id="siteNavigation" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="property.html" class="active" aria-current="page">Properties</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="contact.html" class="nav-cta">Get Started →</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <h1>Explore Properties in Skardu</h1>
+        <p class="intro">Filter karo - Location, Type aur Status se. Image pe click karo to Lightbox khulega.</p>
+
+        <div class="search-bar" role="search" aria-label="Filter properties">
+            <input type="search" id="searchLoc" placeholder="📍 Search - Skardu, Shigar, Khaplu, Sadpara"
+                aria-label="Search by location">
+            <select id="filterType" aria-label="Filter by property type">
+                <option value="all">All Types</option>
+                <option value="house">House</option>
+                <option value="guest house">Guest House</option>
+                <option value="plot">Plot</option>
+            </select>
+            <select id="filterStatus" aria-label="Filter by sale or rent">
+                <option value="all">Sale / Rent</option>
+                <option value="sale">For Sale</option>
+                <option value="rent">For Rent</option>
+            </select>
+        </div>
+
+        <section class="grid" aria-label="Properties">
+            <article class="prop-card" data-loc="Shangrila Skardu" data-type="House" data-status="Sale">
+                <img class="property-image" src="img/Shigri.jpg" alt="Shangrila Hotel House"
+                    data-lightbox>
+                <div class="card-body">
+                    <div class="card-heading">
+                        <span class="status">For Sale</span>
+                        <button class="favorite" type="button" aria-label="Add Shangrila Hotel House to favorites"
+                            aria-pressed="false">♡</button>
+                    </div>
+                    <h2>Shangrila Hotel House</h2>
+                    <p class="details">Shangrila, Skardu • 4 Beds • 10 Marla</p>
+                    <strong class="price">PKR 3.50 Cr</strong>
+                    <a class="enquire" href="contact.html">Enquire →</a>
+                </div>
+            </article>
+
+            <article class="prop-card" data-loc="Airport Road Skardu" data-type="Guest House" data-status="Rent">
+                <img class="property-image" src="img/family-house.jfif" alt="Airport Road House" data-lightbox>
+                <div class="card-body">
+                    <div class="card-heading">
+                        <span class="status">For Rent</span>
+                        <button class="favorite" type="button" aria-label="Add Airport Road House to favorites"
+                            aria-pressed="false">♡</button>
+                    </div>
+                    <h2>Airport Road House</h2>
+                    <p class="details">Airport Road, Skardu • 6 Rooms</p>
+                    <strong class="price">PKR 15,000 /month</strong>
+                    <a class="enquire" href="contact.html">Enquire →</a>
+                </div>
+            </article>
+
+            <article class="prop-card" data-loc="Sadpara Skardu" data-type="House" data-status="Sale">
+                <img class="property-image" src="img/House skardu.jpg" alt="House on Sadpara Road" data-lightbox>
+                <div class="card-body">
+                    <div class="card-heading">
+                        <span class="status">For Sale</span>
+                        <button class="favorite" type="button" aria-label="Add Sadpara Road to favorites"
+                            aria-pressed="false">♡</button>
+                    </div>
+                    <h2>Sadpara Road</h2>
+                    <p class="details">Sadpara, Skardu • 3 Beds</p>
+                    <strong class="price">PKR 80 lac</strong>
+                    <a class="enquire" href="contact.html">Enquire →</a>
+                </div>
+            </article>
+
+            <article class="prop-card" data-loc="Shigar" data-type="House" data-status="Rent">
+                <img class="property-image" src="img/Sale for .jpg" alt="Hargisa Side House" data-lightbox>
+                <div class="card-body">
+                    <div class="card-heading">
+                        <span class="status">For Rent</span>
+                        <button class="favorite" type="button" aria-label="Add Hargisa Side House to favorites"
+                            aria-pressed="false">♡</button>
+                    </div>
+                    <h2>Hargisa Side House</h2>
+                    <p class="details">Shigar • 5 Beds • 1 Kanal</p>
+                    <strong class="price">PKR 10,000/Month</strong>
+                    <a class="enquire" href="contact.html">Enquire →</a>
+                </div>
+            </article>
+
+            <article class="prop-card" data-loc="Khaplu" data-type="Guest House" data-status="Rent">
+                <img class="property-image" src="img/722683596.jpg" alt="Khaplu Palace View Guest House"
+                    data-lightbox>
+                <div class="card-body">
+                    <div class="card-heading">
+                        <span class="status">For Rent</span>
+                        <button class="favorite" type="button" aria-label="Add Khaplu Palace View Guest House to favorites"
+                            aria-pressed="false">♡</button>
+                    </div>
+                    <h2>Khaplu Palace View Guest House</h2>
+                    <p class="details">Khaplu • 4 Rooms</p>
+                    <strong class="price">PKR 50,000 /month</strong>
+                    <a class="enquire" href="contact.html">Enquire →</a>
+                </div>
+            </article>
+
+            <article class="prop-card" data-loc="Skardu" data-type="Plot" data-status="Sale">
+                <img class="property-image" src="img/comercial property.jfif" alt="Skardu City commercial plot"
+                    data-lightbox>
+                <div class="card-body">
+                    <div class="card-heading">
+                        <span class="status">For Sale</span>
+                        <button class="favorite" type="button" aria-label="Add Skardu City Plot to favorites"
+                            aria-pressed="false">♡</button>
+                    </div>
+                    <h2>Skardu City Plot - 10 Marla</h2>
+                    <p class="details">Main Skardu City • 10 Marla</p>
+                    <strong class="price">PKR 75 Lac</strong>
+                    <a class="enquire" href="contact.html">Enquire →</a>
+                </div>
+            </article>
+        </section>
+
+        <p class="empty-state" id="emptyState" role="status">No properties match your filters.</p>
+        <section class="property-gallery" aria-labelledby="gallery-heading">
+            <h2 id="gallery-heading">Property Gallery</h2>
+            <p class="intro">Click a photo to view it larger.</p>
+            <div class="gallery">
+                <a class="gallery-item" href="img/Shigri.jpg">
+                    <img src="img/Shigri.jpg" alt="House in Skardu" data-lightbox>
+                </a>
+                <a class="gallery-item" href="img/House skardu.jpg">
+                    <img src="img/House skardu.jpg" alt="Property in Skardu" data-lightbox>
+                </a>
+                <a class="gallery-item" href="img/guest  house.jpg">
+                    <img src="img/guest  house.jpg" alt="Guest house in Skardu" data-lightbox>
+                </a>
+            </div>
+        </section>
+        <section class="share-section" aria-labelledby="share-heading">
+            <h2 id="share-heading">Share This Website</h2>
+            <a class="share" href="#" data-to="https://wa.me/?text=" aria-label="Share on WhatsApp"><span
+                    aria-hidden="true">☎</span> WhatsApp</a>
+            <a class="share" href="#" data-to="https://www.facebook.com/sharer/sharer.php?u="
+                aria-label="Share on Facebook"><span aria-hidden="true">f</span> Facebook</a>
+            <a class="share" href="#" data-to="https://twitter.com/intent/tweet?url="
+                aria-label="Share on X"><span aria-hidden="true">𝕏</span> X</a>
+            <a class="share" href="#" data-to="https://www.linkedin.com/sharing/share-offsite/?url="
+                aria-label="Share on LinkedIn"><span aria-hidden="true">in</span> LinkedIn</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div><strong>SkarduHub</strong><br>BUY, SELL, RENT, SKARDU</div>
+        <nav aria-label="Footer navigation">
+            <a href="index.html">Home</a><br>
+            <a href="property.html">Properties</a><br>
+            <a href="about.html">About</a><br>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div>
+            📞 <a href="tel:03467988091">03467988091</a><br>
+            ✉️ <a href="mailto:hello@skarduhub.com">hello@skarduhub.com</a><br>
+            ✉️ <a href="mailto:sagarsarwar091@gmail.com">sagarsarwar091@gmail.com</a><br><br>
+            📍 Skardu, Gilgit-Baltistan
+        </div>
+        <div>© 2026 SkarduHub. All rights reserved.</div>
+    </footer>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Property image">
+        <button class="lightbox-close" type="button" aria-label="Close image">&times;</button>
+        <img src="" alt="">
+    </div>
+
+    <script>
+        const searchInput = document.getElementById("searchLoc");
+        const typeFilter = document.getElementById("filterType");
+        const statusFilter = document.getElementById("filterStatus");
+        const cards = document.querySelectorAll(".prop-card");
+        const emptyState = document.getElementById("emptyState");
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImage = lightbox.querySelector("img");
+        const menuButton = document.getElementById("menuButton");
+        const siteNavigation = document.getElementById("siteNavigation");
+
+        function filterProperties() {
+            const location = searchInput.value.trim().toLowerCase();
+            const type = typeFilter.value.toLowerCase();
+            const status = statusFilter.value.toLowerCase();
+            let visibleCount = 0;
+
+            cards.forEach(function (card) {
+                const matchesLocation = card.dataset.loc.toLowerCase().includes(location);
+                const matchesType = type === "all" || card.dataset.type.toLowerCase() === type;
+                const matchesStatus = status === "all" || card.dataset.status.toLowerCase() === status;
+                const isVisible = matchesLocation && matchesType && matchesStatus;
+                card.hidden = !isVisible;
+                if (isVisible) visibleCount += 1;
+            });
+
+            emptyState.style.display = visibleCount === 0 ? "block" : "none";
+        }
+
+        searchInput.addEventListener("input", filterProperties);
+        typeFilter.addEventListener("change", filterProperties);
+        statusFilter.addEventListener("change", filterProperties);
+
+        document.querySelectorAll(".share").forEach(function (button) {
+            button.addEventListener("click", function (event) {
+                event.preventDefault();
+                const shareUrl = button.dataset.to + encodeURIComponent(window.location.href);
+                window.open(shareUrl, "_blank", "noopener,noreferrer");
+            });
+        });
+
+        menuButton.addEventListener("click", function () {
+            const isOpen = menuButton.getAttribute("aria-expanded") !== "true";
+            menuButton.setAttribute("aria-expanded", String(isOpen));
+            menuButton.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+            siteNavigation.classList.toggle("is-open", isOpen);
+        });
+
+        document.querySelectorAll(".favorite").forEach(function (button) {
+            button.addEventListener("click", function () {
+                const isFavorite = button.getAttribute("aria-pressed") !== "true";
+                button.setAttribute("aria-pressed", String(isFavorite));
+                button.textContent = isFavorite ? "♥" : "♡";
+            });
+        });
+
+        function closeLightbox() {
+            lightbox.classList.remove("is-open");
+            lightboxImage.src = "";
+        }
+
+        document.querySelectorAll("[data-lightbox]").forEach(function (image) {
+            image.addEventListener("click", function (event) {
+                event.preventDefault();
+                lightboxImage.src = image.src;
+                lightboxImage.alt = image.alt;
+                lightbox.classList.add("is-open");
+            });
+        });
+
+        lightbox.querySelector(".lightbox-close").addEventListener("click", closeLightbox);
+        lightbox.addEventListener("click", function (event) {
+            if (event.target === lightbox) closeLightbox();
+        });
+        document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape" && lightbox.classList.contains("is-open")) closeLightbox();
+        });
+    </script>
+</body>
+
+</html>
